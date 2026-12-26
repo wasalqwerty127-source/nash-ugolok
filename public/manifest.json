@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Наш уголок",
+  "short_name": "Наш уголок",
+  "description": "Маленький уютный уголок для самой любимой",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF3EA",
+  "theme_color": "#F0A0B8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
